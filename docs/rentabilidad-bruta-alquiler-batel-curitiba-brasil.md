@@ -1,0 +1,16 @@
+# Rentabilidad bruta del alquiler en Batel, Curitiba (Brasil): 3,2 % al año (diciembre de 2026)
+
+Rentabilidad bruta anual de comprar un apartamento para alquiler en Batel, Curitiba (Brasil), calculada con 36 avisos de alquiler y 187 de venta con área (diciembre de 2026). El m² se arrienda por R$ 53 al mes y se vende por R$ 19.981: 3,2 % bruto al año, unos 31 años de alquiler para pagar el precio. Datos en CSV y JSON (CC BY 4.0).
+
+## Qué dicen los datos
+
+- Venta mediana por m²: R$ 19.981 (n = 187).
+- Años de alquiler para igualar el precio: 31.
+- Rentabilidad bruta: 3,2 % anual.
+- Alquiler mediano por m²: R$ 53 al mes (n = 36).
+
+**Muestra:** 223 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/rentabilidad-bruta-alquiler-batel-curitiba-brasil](https://www.aptologia.com/estudios/rentabilidad-bruta-alquiler-batel-curitiba-brasil)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
