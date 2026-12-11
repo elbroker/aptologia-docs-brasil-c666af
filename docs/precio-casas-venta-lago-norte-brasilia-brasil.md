@@ -1,0 +1,16 @@
+# Casas en venta en Lago Norte, Brasília (Brasil): precio mediano R$ 3.295.000, R$ 5.833 por m² (diciembre de 2026)
+
+¿Cuánto cuestan los casas en venta en Lago Norte, Brasília (Brasil)? Con 139 avisos únicos (diciembre de 2026), la mediana es R$ 3.295.000 y la mitad central va de R$ 2.100.000 a R$ 4.300.000. Son el 72,0 % de la oferta. Datos en CSV y JSON (CC BY 4.0).
+
+## Qué dicen los datos
+
+- Mediana: R$ 3.295.000 (US$ 580.180).
+- Percentiles 25 y 75: R$ 2.100.000 y R$ 4.300.000.
+- Por m²: R$ 5.833 (n = 139).
+- Participación en la oferta: 72,0 %.
+
+**Muestra:** 139 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/precio-casas-venta-lago-norte-brasilia-brasil](https://www.aptologia.com/estudios/precio-casas-venta-lago-norte-brasilia-brasil)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
