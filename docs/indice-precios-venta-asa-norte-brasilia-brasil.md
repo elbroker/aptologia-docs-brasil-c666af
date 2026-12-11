@@ -1,0 +1,17 @@
+# Venta en Asa Norte, Brasília (Brasil): precio mediano R$ 550.000 y R$ 11.377 por m² (diciembre de 2026)
+
+Índice de precios de venta de vivienda en Asa Norte, Brasília (Brasil) con 756 avisos únicos vigentes en diciembre de 2026. El precio mediano pedido es R$ 550.000 (US$ 96.843), con 756 avisos únicos. La mitad central de los avisos está entre R$ 330.000 y R$ 1.150.000: el rango intercuartílico equivale al 149,1 % de la mediana. El precio mediano por metro cuadrado es R$ 11.377 (US$ 2.003), con 756 avisos que informan el área. Incluye mediana, cuartiles y precio por m² por tipo de inmueble, en moneda local y en dólares. Datos agregados descargables en CSV y JSON con licencia CC BY 4.0.
+
+## Resumen del estudio
+
+- El precio mediano pedido es R$ 550.000 (US$ 96.843), con 756 avisos únicos.
+- La mitad central de los avisos está entre R$ 330.000 y R$ 1.150.000: el rango intercuartílico equivale al 149,1 % de la mediana.
+- El precio mediano por metro cuadrado es R$ 11.377 (US$ 2.003), con 756 avisos que informan el área.
+- Apartamentos: mediana R$ 730.000, R$ 13.116/m² (n = 430).
+- Otros: mediana R$ 410.000, R$ 6.833/m² (n = 326).
+
+**Muestra:** 756 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/indice-precios-venta-asa-norte-brasilia-brasil](https://www.aptologia.com/estudios/indice-precios-venta-asa-norte-brasilia-brasil)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
